@@ -1,0 +1,16 @@
+*.class
+*.exe
+*.dll
+
+.idea/
+.vscode/
+.settings/
+bin/
+obj/
+build/
+
+.gradle/
+.m2/
+
+.DS_Store
+Thumbs.db
